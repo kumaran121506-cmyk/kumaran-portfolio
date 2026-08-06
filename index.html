@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>M. Kumaran | AI & Data Science Engineer Portfolio</title>
+  <meta name="description" content="Portfolio of M. Kumaran - B.Tech AI & Data Science Student at Apollo Engineering College, Aspiring AI Engineer, Machine Learning Enthusiast, and Full Stack Learner.">
+  <meta name="keywords" content="M Kumaran, Apollo Engineering College, AI Engineer, Data Science, Machine Learning, Python, Portfolio, Web Developer">
+  <meta name="author" content="M. Kumaran">
+  
+  <!-- Open Graph / Social Media -->
+  <meta property="og:title" content="M. Kumaran | AI & Data Science Portfolio">
+  <meta property="og:description" content="Aspiring AI Engineer | Machine Learning Enthusiast | Full Stack Learner">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress-bar" id="progressBar"></div>
+
+  <!-- Background Ambient Floating Light Blobs -->
+  <div class="bg-blobs-container">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <!-- Custom Glowing Pointer Follower -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-badge">&lt;/&gt;</span> Kumaran<span class="text-gradient">.ai</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="#contact" class="nav-cta">Hire Me</a></li>
+      </ul>
+
+      <div class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="pulse-dot"></span> Available for AI & Engineering Projects
+          </div>
+          
+          <h1 class="hero-title">
+            Hi, I'm <span class="text-gradient">M. Kumaran</span>
+          </h1>
+
+          <div class="typing-container">
+            <span>I'm a </span>
+            <span class="typed-text" id="typedText"></span>
+          </div>
+
+          <p class="hero-description">
+            Aspiring AI Engineer &bull; Machine Learning Enthusiast &bull; Full Stack Learner. Crafting intelligent algorithms, data pipelines, and sleek web experiences.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-primary">
+              <i class="fa-solid fa-rocket"></i> View Projects
+            </a>
+            <button class="btn btn-secondary" id="resumeBtn">
+              <i class="fa-solid fa-file-arrow-down"></i> Download Resume
+            </button>
+            <a href="#contact" class="btn btn-outline">
+              <i class="fa-solid fa-paper-plane"></i> Contact Me
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-avatar-wrapper">
+          <div class="avatar-glow-ring"></div>
+          <div class="avatar-circle">
+            <img src="assets/images/profile.jpg" alt="M. Kumaran - AI & Data Science Student" id="profileImage">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Me Section -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// Introduction</span>
+        <h2 class="section-title">About Me</h2>
+        <p class="section-subtitle">Passionate about turning data into actionable intelligence and building future-proof AI systems.</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="glass-card about-card reveal">
+          <p class="about-text">
+            I am <strong>M. Kumaran</strong>, currently pursuing <strong>B.Tech in Artificial Intelligence and Data Science</strong>. I am passionate about Artificial Intelligence, Machine Learning, Web Development, and problem-solving. I enjoy building innovative projects and continuously learning new technologies. My goal is to become a skilled AI Engineer and contribute to impactful real-world solutions.
+          </p>
+        </div>
+
+        <div class="about-highlights reveal delay-1">
+          <div class="highlight-box">
+            <div class="highlight-icon"><i class="fa-solid fa-brain"></i></div>
+            <div>
+              <div class="highlight-title">AI & ML Focus</div>
+              <div class="highlight-sub">Deep Learning & Predictive Models</div>
+            </div>
+          </div>
+
+          <div class="highlight-box">
+            <div class="highlight-icon"><i class="fa-solid fa-chart-pie"></i></div>
+            <div>
+              <div class="highlight-title">Data Analytics</div>
+              <div class="highlight-sub">Statistical Analysis & Mining</div>
+            </div>
+          </div>
+
+          <div class="highlight-box">
+            <div class="highlight-icon"><i class="fa-solid fa-code"></i></div>
+            <div>
+              <div class="highlight-title">Full Stack Tech</div>
+              <div class="highlight-sub">Modern Web Applications</div>
+            </div>
+          </div>
+
+          <div class="highlight-box">
+            <div class="highlight-icon"><i class="fa-solid fa-lightbulb"></i></div>
+            <div>
+              <div class="highlight-title">Problem Solving</div>
+              <div class="highlight-sub">Algorithms & Logic Building</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section class="section" id="education">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// Academic Journey</span>
+        <h2 class="section-title">Education</h2>
+        <p class="section-subtitle">Foundation in computer science, statistics, and artificial intelligence.</p>
+      </div>
+
+      <div class="education-timeline">
+        <div class="glass-card timeline-card reveal">
+          <div class="education-header">
+            <div>
+              <h3 class="edu-degree">B.Tech Artificial Intelligence & Data Science</h3>
+              <p class="text-gradient" style="font-weight: 600; margin-top: 0.2rem;">Undergraduate Degree Program</p>
+            </div>
+            <span class="edu-badge">Currently Pursuing</span>
+          </div>
+
+          <div class="edu-details-grid">
+            <div class="edu-item">
+              <div class="edu-item-label"><i class="fa-solid fa-building-columns"></i> College Name</div>
+              <div class="edu-item-value">Apollo Engineering College</div>
+            </div>
+
+            <div class="edu-item">
+              <div class="edu-item-label"><i class="fa-solid fa-calendar-days"></i> Academic Year</div>
+              <div class="edu-item-value">2023 – 2027</div>
+            </div>
+
+            <div class="edu-item">
+              <div class="edu-item-label"><i class="fa-solid fa-graduation-cap"></i> Current CGPA</div>
+              <div class="edu-item-value">7.9 / 10</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// Technical Expertise</span>
+        <h2 class="section-title">Skills & Technologies</h2>
+        <p class="section-subtitle">Comprehensive toolkit for AI development, data processing, and web development.</p>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Programming -->
+        <div class="glass-card skill-category-card reveal">
+          <div class="category-header">
+            <i class="fa-solid fa-laptop-code category-icon"></i>
+            <h3 class="category-title">Programming</h3>
+          </div>
+          <div class="skills-list">
+            <span class="skill-tag"><i class="fa-brands fa-python"></i> Python</span>
+            <span class="skill-tag"><i class="fa-brands fa-java"></i> Java</span>
+            <span class="skill-tag"><i class="fa-solid fa-code"></i> C Language</span>
+            <span class="skill-tag"><i class="fa-solid fa-database"></i> SQL</span>
+          </div>
+        </div>
+
+        <!-- Web -->
+        <div class="glass-card skill-category-card reveal delay-1">
+          <div class="category-header">
+            <i class="fa-solid fa-globe category-icon"></i>
+            <h3 class="category-title">Web Development</h3>
+          </div>
+          <div class="skills-list">
+            <span class="skill-tag"><i class="fa-brands fa-html5"></i> HTML5</span>
+            <span class="skill-tag"><i class="fa-brands fa-css3-alt"></i> CSS3</span>
+            <span class="skill-tag"><i class="fa-brands fa-js"></i> JavaScript</span>
+          </div>
+        </div>
+
+        <!-- AI & Data Science -->
+        <div class="glass-card skill-category-card reveal delay-2">
+          <div class="category-header">
+            <i class="fa-solid fa-microchip category-icon"></i>
+            <h3 class="category-title">AI & Data Science</h3>
+          </div>
+          <div class="skills-list">
+            <span class="skill-tag"><i class="fa-solid fa-robot"></i> Machine Learning</span>
+            <span class="skill-tag"><i class="fa-solid fa-chart-simple"></i> Data Analysis</span>
+            <span class="skill-tag"><i class="fa-solid fa-layer-group"></i> TensorFlow</span>
+            <span class="skill-tag"><i class="fa-solid fa-cube"></i> NumPy</span>
+            <span class="skill-tag"><i class="fa-solid fa-table"></i> Pandas</span>
+          </div>
+        </div>
+
+        <!-- Tools -->
+        <div class="glass-card skill-category-card reveal delay-3">
+          <div class="category-header">
+            <i class="fa-solid fa-wrench category-icon"></i>
+            <h3 class="category-title">Tools & Platforms</h3>
+          </div>
+          <div class="skills-list">
+            <span class="skill-tag"><i class="fa-brands fa-git-alt"></i> Git</span>
+            <span class="skill-tag"><i class="fa-brands fa-github"></i> GitHub</span>
+            <span class="skill-tag"><i class="fa-solid fa-terminal"></i> VS Code</span>
+            <span class="skill-tag"><i class="fa-solid fa-book-open-reader"></i> Jupyter Notebook</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications Section -->
+  <section class="section" id="certifications">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// Credentials</span>
+        <h2 class="section-title">Certifications</h2>
+        <p class="section-subtitle">Verified courses and professional specialization credentials.</p>
+      </div>
+
+      <div class="coming-soon-wrapper reveal">
+        <div class="glass-card coming-soon-card">
+          <div class="coming-soon-icon pulse-glow">
+            <i class="fa-solid fa-certificate"></i>
+          </div>
+          <h3 class="coming-soon-title">Certifications</h3>
+          <div class="coming-soon-badge">🚀 Coming Soon...</div>
+          <p class="coming-soon-subtitle">
+            I am currently completing professional certifications in Artificial Intelligence, Machine Learning, Data Science, Python, and Web Development. Verified certificates will be added soon.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// Portfolio Works</span>
+        <h2 class="section-title">Featured Projects</h2>
+        <p class="section-subtitle">Key engineering solutions built across Artificial Intelligence, Machine Learning, and Web.</p>
+      </div>
+
+      <div class="coming-soon-wrapper reveal">
+        <div class="glass-card coming-soon-card floating-hover">
+          <div class="coming-soon-icon pulse-glow">
+            <i class="fa-solid fa-laptop-code"></i>
+          </div>
+          <h3 class="coming-soon-title">Featured Projects</h3>
+          <div class="coming-soon-badge">🚀 Coming Soon...</div>
+          <p class="coming-soon-subtitle">
+            Exciting AI, Machine Learning, Data Science, and Web Development projects are currently under development and will be showcased here soon.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Achievements Section -->
+  <section class="section" id="achievements">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// Milestones</span>
+        <h2 class="section-title">Key Achievements</h2>
+        <p class="section-subtitle">Track record of continuous growth and technical output.</p>
+      </div>
+
+      <div class="coming-soon-wrapper reveal">
+        <div class="glass-card coming-soon-card gradient-border-card">
+          <div class="coming-soon-icon pulse-glow">
+            <i class="fa-solid fa-trophy"></i>
+          </div>
+          <h3 class="coming-soon-title">Key Achievements</h3>
+          <div class="coming-soon-badge">🏆 Coming Soon...</div>
+          <p class="coming-soon-subtitle">
+            My achievements, hackathons, internships, certifications, and technical milestones will be updated here as I continue my learning journey.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// Get In Touch</span>
+        <h2 class="section-title">Contact Me</h2>
+        <p class="section-subtitle">Have a project, collaboration idea, or internship opportunity? Let's connect!</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="glass-card contact-info-card reveal">
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+              <div class="contact-label">Email</div>
+              <div class="contact-val"><a href="mailto:kumaran@gmail.com">kumaran@gmail.com</a></div>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+            <div>
+              <div class="contact-label">Phone</div>
+              <div class="contact-val"><a href="tel:+918056734856">+91 8056734856</a></div>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+            <div>
+              <div class="contact-label">LinkedIn</div>
+              <div class="contact-val"><a href="https://linkedin.com/in/m-kumaran-ai" target="_blank" rel="noopener">linkedin.com/in/m-kumaran-ai</a></div>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-brands fa-github"></i></div>
+            <div>
+              <div class="contact-label">GitHub</div>
+              <div class="contact-val"><a href="https://github.com/kumaran-ai" target="_blank" rel="noopener">github.com/kumaran-ai</a></div>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+              <div class="contact-label">Location</div>
+              <div class="contact-val">Tamil Nadu, India</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card contact-form-card reveal delay-1">
+          <form id="contactForm">
+            <div class="form-group">
+              <label class="form-label" for="userName">Your Name</label>
+              <input type="text" id="userName" class="form-input" placeholder="e.g. Alex Rivera" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="userEmail">Your Email</label>
+              <input type="email" id="userEmail" class="form-input" placeholder="e.g. alex@example.com" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="msgSubject">Subject</label>
+              <input type="text" id="msgSubject" class="form-input" placeholder="e.g. AI Project Collaboration" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="userMsg">Message</label>
+              <textarea id="userMsg" class="form-textarea" placeholder="Write your message here..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">
+              <i class="fa-solid fa-paper-plane"></i> Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="social-links">
+        <a href="https://linkedin.com/in/m-kumaran-ai" target="_blank" rel="noopener" class="social-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://github.com/kumaran-ai" target="_blank" rel="noopener" class="social-btn" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="mailto:kumaran@gmail.com" class="social-btn" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        <a href="tel:+918056734856" class="social-btn" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+      </div>
+
+      <p class="footer-copy">&copy; 2026 M. Kumaran. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scroll To Top Button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <!-- Toast Notification -->
+  <div class="toast-notification" id="toastNotification">
+    <i class="fa-solid fa-circle-check" style="color: var(--primary);"></i>
+    <span id="toastMsg">Notification message</span>
+  </div>
+
+  <!-- Interactive Project / Resume Modal Overlay -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="glass-card modal-card">
+      <button class="modal-close" id="modalClose"><i class="fa-solid fa-xmark"></i></button>
+      <h3 class="modal-title" id="modalTitle" style="font-family: var(--font-heading); font-size: 1.6rem; color: var(--primary); margin-bottom: 1rem;">Project Details</h3>
+      <div id="modalBody" style="color: var(--text-muted); line-height: 1.7;">
+        Modal content goes here...
+      </div>
+      <div style="margin-top: 1.5rem; display: flex; justify-content: flex-end;">
+        <button class="btn btn-secondary btn-sm" id="modalActionBtn">Close Preview</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
