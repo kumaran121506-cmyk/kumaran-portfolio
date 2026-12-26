@@ -291,11 +291,21 @@ document.addEventListener('DOMContentLoaded', () => {
      -------------------------------------------------------------------------- */
   const contactForm = document.getElementById('contactForm');
   if (contactForm) {
-    contactForm.addEventListener('submit', (e) => {
+    const FORMSPREE_ID = 'mljnappp'; // from formspree.io
+    contactForm.addEventListener('submit', async (e) => {
       e.preventDefault();
-      const userName = document.getElementById('userName').value;
-      showToast(`Thank you, ${userName}! Your message has been sent to M. Kumaran.`);
-      contactForm.reset();
+      try {
+        const res = await fetch(`https://formspree.io/f/${FORMSPREE_ID}`, {
+          method: 'POST',
+          body: new FormData(contactForm),
+          headers: { Accept: 'application/json' }
+        });
+        if (!res.ok) throw new Error();
+        showToast('Message sent!');
+        contactForm.reset();
+      } catch {
+        showToast('Could not send. Please email me instead.');
+      }
     });
   }
 
